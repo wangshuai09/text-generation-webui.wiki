@@ -18,3 +18,7 @@ git merge patch/npu_support_patch
 bash start_linux.sh --listen --trust-remote-code
 ```
 2. run `bash install_for_ascend.sh`
+
+-------
+
+Will continue to push this work into the upstream. Need more voices from users in upstream community.
