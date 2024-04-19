@@ -11,7 +11,7 @@ Because the upstream don't fully accept the PR for using text-generation-webui w
 ```shell
 set -e
 git clone https://github.com/oobabooga/text-generation-webui.git
-cd text-genratioin-webui
+cd text-generatioin-webui
 git remote add patch https://github.com/wangshuai09/text-generation-webui.git
 git fetch patch
 git merge patch/npu_support_patch
